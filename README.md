@@ -10,6 +10,7 @@ Contact: [euvoor@gmail.com](mailto:euvoor@gmail.com)
 
 | Project | What I contributed |
 | --- | --- |
+| [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/releases/tag/11.4.0-beta.1) | Fixed a bug where WooCommerce prepared the same ability input twice before checking permissions. Included in the beta. [#70840](https://github.com/woocommerce/woocommerce/pull/70840) |
 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/releases/tag/11.4.0-dev) | Stopped the development build from preparing the same ability input twice before checking permissions. [#70840](https://github.com/woocommerce/woocommerce/pull/70840) |
 | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler/releases/tag/5.52.0) | Gave each Celery worker its own health check so Docker Compose can flag the worker that stopped responding. [#13307](https://github.com/prowler-cloud/prowler/pull/13307) |
 | [WordPress/mcp-adapter](https://github.com/WordPress/mcp-adapter/releases/tag/v0.7.2) | Made tool and prompt permission callbacks receive the same validated input as the underlying WordPress ability. [#444](https://github.com/WordPress/mcp-adapter/pull/444) |
