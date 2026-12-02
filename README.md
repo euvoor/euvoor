@@ -10,6 +10,7 @@ Contact: [euvoor@gmail.com](mailto:euvoor@gmail.com)
 
 | Project | What I contributed |
 | --- | --- |
+| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail/releases/tag/v0.6.0-nightly.5) | Added a menu for choosing which open chat receives a review draft. Included in the nightly build. [#1540](https://github.com/JetBrains/thinkrail/pull/1540) |
 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/releases/tag/11.4.0-beta.1) | Fixed a bug where WooCommerce prepared the same ability input twice before checking permissions. Included in the beta. [#70840](https://github.com/woocommerce/woocommerce/pull/70840) |
 | [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce/releases/tag/11.4.0-dev) | Stopped the development build from preparing the same ability input twice before checking permissions. [#70840](https://github.com/woocommerce/woocommerce/pull/70840) |
 | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler/releases/tag/5.52.0) | Gave each Celery worker its own health check so Docker Compose can flag the worker that stopped responding. [#13307](https://github.com/prowler-cloud/prowler/pull/13307) |
